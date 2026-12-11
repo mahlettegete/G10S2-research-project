@@ -1,6 +1,6 @@
 # data/ - e-SHE survey data (main study)
 
-**Owner:** Mahlet Tegete (Member 3 - data management and collection coordination)
+**Owner:** Mahlet Tegete  
 **Study:** Factors affecting the adoption of the e-SHE platform among students and instructors at Addis Ababa University (AAU). Quantitative cross-sectional survey (Google Forms, student and instructor versions).
 
 ## Files
@@ -24,7 +24,7 @@
 - Please do not edit the data; send corrections to Member 3.
 
 ## Anonymity
-The forms did not collect names or emails. Exact submission times were removed (date only). Because only one instructor answered the main survey, **instructor rank, gender and college are withheld**: they would identify that person. Raw exports are held by Member 3 and are available to the instructor on request. Report instructor results only as a single anonymous case.
+The forms did not collect names or emails. Exact submission times were removed (date only). Because only one instructor answered the main survey, **instructor rank, gender and college are withheld**: they would identify that person. Raw exports are also upload on this folder /Students_form_raw_responses and /Instructors_form_raw_responses. Report instructor results only as a single anonymous case.
 
 ## Coverage limits (see `data-collection-log.md` for details)
 1. Very small sample: 13 students and 1 instructor, compared with about 385 from the proposal's sample-size formula.
