@@ -1,0 +1,14 @@
+﻿respondent_id,consent,used_eshe,training_received,gender,program_level,campus,learned_via,duration_used,Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,login_freq,intention,recommend,challenges,suggestions,collection_date,duration_code,login_freq_code,flag_non_user
+S001,Yes,Yes,Yes,Male,Undergraduate,4 Kilo,Through my university/department,Less than 3 months,3,2,2,4,4,2,3,2,3,Never,1,1,,,2026-12-09,2,1,No
+S002,Yes,No,No,Female,Undergraduate,Sefereselam,Through social media,Never,3,3,3,3,4,3,2,3,3,Never,4,3,Never used it,,2026-12-09,1,1,Yes
+S003,Yes,Yes,No,Female,Undergraduate,Sefereselam,Through my university/department,Less than 3 months,1,1,1,3,3,1,1,1,4,A few times per semester,1,1,,,2026-12-09,2,2,No
+S004,Yes,Yes,Yes,Female,Undergraduate,5 Kilo,Through my university/department,Less than 3 months,3,3,3,3,1,3,2,4,4,Never,3,3,,,2026-12-10,2,1,No
+S005,Yes,Yes,No,Female,Undergraduate,4 Kilo,Through my university/department,Less than 3 months,4,3,4,2,4,2,1,2,2,Never,3,4,Limited number of courses given on the platform and lack of awareness about it,,2026-12-10,2,1,No
+S006,Yes,Yes,No,Male,Undergraduate,Lideta,Through my university/department,Less than 3 months,3,4,3,4,2,4,2,2,2,A few times per semester,2,3,,,2026-12-10,2,2,No
+S007,Yes,Yes,Yes,Female,Undergraduate,6 Kilo,Through my university/department,Less than 3 months,4,4,4,4,3,4,4,4,4,Weekly,4,4,"When I fist encounter the platform,it was a bit challenging to navigate the sections.",It is better as it is but to increase it's user friendly approach for the future.,2026-12-10,2,4,No
+S008,Yes,No,No,Female,Undergraduate,4 Kilo,,Never,3,3,3,3,3,3,3,3,2,Never,3,3,,,2026-12-10,1,1,Yes
+S009,Yes,Yes,Yes,Female,Undergraduate,4 Kilo,Through classmates/colleagues,Less than 3 months,2,2,2,3,4,3,2,2,4,A few times per semester,2,2,,,2026-12-10,2,2,No
+S010,Yes,Yes,No,Male,Undergraduate,4 Kilo,Through classmates/colleagues,Less than 3 months,1,1,1,1,4,3,2,3,4,A few times per semester,3,3,"I didn't have any challenge, but I wasn't giving attention to the courses I was taking. Honestly speaking, I skip all the courses and then I got the answer for the exercise from fellow students.",I have used once e-SHE because our university make it mandatory to take the course and earn certificate and I have no idea what really; it is.,2026-12-10,2,2,No
+S011,Yes,Yes,No,Female,Undergraduate,5 Kilo,Through my university/department,3–6 months,3,3,3,4,4,4,4,2,2,A few times per semester,3,3,,,2026-12-10,3,2,No
+S012,Yes,Yes,No,Female,Undergraduate,4 Kilo,Through my university/department,Less than 3 months,4,3,3,3,5,3,2,2,2,Never,3,3,,,2026-12-11,2,1,No
+S013,Yes,No,No,Female,Undergraduate,4 Kilo,Through classmates/colleagues,Never,3,3,3,3,3,2,4,3,3,Never,3,3,,,2026-12-11,1,1,Yes
