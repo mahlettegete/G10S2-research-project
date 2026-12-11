@@ -1,6 +1,6 @@
 # Data collection log
 
-**Prepared by:** Mahlet Tegete. Planned window: Dec 8-10, 2026. Timestamps as recorded by Google Sheets.
+**Prepared by:** Mahlet Tegete. Planned window: Dec 8-10, 2026,internal deadline Dec 11, 2026. Timestamps as recorded by Google Sheets.
 
 ## 1. Instruments
 Two Google Forms (student and instructor versions, see `/instruments`). Opening questions: consent, "used e-SHE at least once", training received. Then demographics, five-point Likert items, adoption items (login frequency, intention to continue, recommend) and two open-ended questions.
