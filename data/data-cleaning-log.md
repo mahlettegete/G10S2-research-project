@@ -1,6 +1,6 @@
 # Data cleaning and anonymization log
 
-Raw exports are held by Member 3 and never edited. All changes below were made on copies.
+Raw exports are held by Mahlet Tegete and never edited. All changes below were made on copies.
 
 | # | Applies to | Change | Reason |
 |---|---|---|---|
