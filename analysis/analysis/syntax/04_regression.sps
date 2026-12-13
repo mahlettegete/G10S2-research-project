@@ -1,0 +1,21 @@
+* 04_regression.sps - EXPLORATORY ONLY (n=13, 2 predictors, 6.5 cases per predictor).
+* Students: all (n=13).
+REGRESSION /MISSING LISTWISE
+  /STATISTICS COEFF OUTS CI(95) R ANOVA COLLIN TOL
+  /DEPENDENT intention /METHOD=ENTER PE Q04
+  /SCATTERPLOT=(*ZRESID,*ZPRED)
+  /RESIDUALS DURBIN HISTOGRAM(ZRESID) NORMPROB(ZRESID)
+  /CASEWISE PLOT(ZRESID) OUTLIERS(2)
+  /SAVE COOK ZRESID.
+EXAMINE VARIABLES=ZRE_1 /PLOT NPPLOT.
+* Students: users only (n=10).
+USE ALL.
+FILTER BY #dummy.
+COMPUTE #dummy = (flag_non_user = 'No').
+FILTER BY #dummy.
+REGRESSION /MISSING LISTWISE
+  /STATISTICS COEFF OUTS CI(95) R ANOVA COLLIN TOL
+  /DEPENDENT intention /METHOD=ENTER PE Q04
+  /RESIDUALS DURBIN.
+FILTER OFF.
+* Instructors: n=1. No regression and no correlation are possible (zero variance, zero df).

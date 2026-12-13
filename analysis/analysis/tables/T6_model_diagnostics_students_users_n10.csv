@@ -1,0 +1,15 @@
+,value
+n,10
+predictors,2
+cases per predictor,5.0
+R2,0.578
+Adj R2,0.457
+F,4.79
+df,"2,7"
+F p,0.049
+Durbin-Watson,1.68
+Shapiro-Wilk p (residuals),0.673
+Breusch-Pagan p,0.383
+max |std residual|,1.77
+max Cook's D,1.399
+Cook's D > 4/n,2
