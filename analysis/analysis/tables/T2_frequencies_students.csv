@@ -1,0 +1,23 @@
+Variable,Category,n,%
+gender,Female,10,76.9
+gender,Male,3,23.1
+program_level,Undergraduate,13,100.0
+campus,4 Kilo,7,53.8
+campus,Sefereselam,2,15.4
+campus,5 Kilo,2,15.4
+campus,Lideta,1,7.7
+campus,6 Kilo,1,7.7
+training_received,No,9,69.2
+training_received,Yes,4,30.8
+used_eshe,Yes,10,76.9
+used_eshe,No,3,23.1
+learned_via,Through my university/department,8,61.5
+learned_via,Through classmates/colleagues,3,23.1
+learned_via,Through social media,1,7.7
+learned_via,,1,7.7
+duration_used,Never,3,23.1
+duration_used,Less than 3 months,9,69.2
+duration_used,3–6 months,1,7.7
+login_freq,Never,7,53.8
+login_freq,A few times per semester,5,38.5
+login_freq,Weekly,1,7.7

@@ -1,0 +1,14 @@
+,Item,n,M,SD,Min,Max
+Q01,Improves learning performance,10.0,2.8,1.14,1.0,4.0
+Q02,Complete tasks faster,10.0,2.6,1.07,1.0,4.0
+Q03,Overall useful,10.0,2.6,1.07,1.0,4.0
+Q04,Easy to find what I need,10.0,3.1,0.99,1.0,4.0
+Q05,Reliable internet/device,10.0,3.4,1.17,1.0,5.0
+Q06,Others find it useful,10.0,2.9,0.99,1.0,4.0
+Q07,Adequate training,10.0,2.3,1.06,1.0,4.0
+Q08,Technical support available,10.0,2.4,0.97,1.0,4.0
+Q09,Dept encourages use,10.0,3.1,0.99,2.0,4.0
+PE,PE composite (Q01-Q03),10.0,2.67,1.05,1.0,4.0
+intention,Intend to continue,10.0,2.5,0.97,1.0,4.0
+recommend,Would recommend,10.0,2.7,1.06,1.0,4.0
+login_freq_code,Login frequency (1-4),10.0,1.8,0.92,1.0,4.0

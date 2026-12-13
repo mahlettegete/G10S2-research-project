@@ -1,0 +1,4 @@
+Scale,items,Cronbach alpha,Decision
+PE (Q01-Q03),3,0.96,Keep as composite (alpha >= .70)
+"FC (Q05,Q07,Q08) - rejected",3,-0.02,Alpha < 0: use items separately
+"SI (Q06,Q09) - rejected",2,-0.51,Alpha < 0: use items separately
